@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List | Tugas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">PLANNER HARIAN</p>
+      <h1>To-Do List</h1>
+      <p class="subtitle">TUGAS WOIII!!, KERJAINN!!!.</p>
+    </header>
+
+    <section class="input-area" aria-label="Tambah tugas">
+      <input id="input-tugas" type="text" placeholder="Tulis tugas..." autocomplete="off">
+      <button id="btn-tambah" type="button">Tambah</button>
+    </section>
+
+    <p id="pesan-error" class="message" role="alert"></p>
+
+    <section class="list-area">
+      <div class="list-heading">
+        <h2>Daftar tugas</h2>
+        <span id="jumlah-tugas" class="count">0 tugas</span>
+      </div>
+      <ul id="daftar"></ul>
+      <p id="kosong" class="empty-state">Belum ada tugas. Yuk, tambahkan tugas pertamamu!</p>
+    </section>
+
+    <footer>Data tugas tersimpan otomatis di browser kamu.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
